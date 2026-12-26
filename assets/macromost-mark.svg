@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="МакроМост">
+  <!-- A3 М-мост с акцентом перехода: изумрудные пилоны и трос, синее полотно со стрелой направо -->
+  <g fill="#1B6B46">
+    <rect x="7.5" y="7" width="7.5" height="50" rx="1.2"/>
+    <rect x="49" y="7" width="7.5" height="50" rx="1.2"/>
+  </g>
+  <path d="M11.2 12.5 C18.5 12.5 22.5 36.5 32 36.5 C41.5 36.5 45.5 12.5 52.8 12.5" fill="none" stroke="#1B6B46" stroke-width="6.2" stroke-linecap="butt"/>
+  <path d="M3 45.4 H52.6 L52.6 42.4 L62 48.15 L52.6 53.9 L52.6 50.9 H3 Z" fill="#1D4ED8"/>
+</svg>

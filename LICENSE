@@ -1,0 +1,26 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Материалы этого репозитория — публичная документация и витрина коммерческого
+продукта «МакроМост» (перенос и конвертация макросов Excel в Р7-Офис и
+AlterOffice). Исходный код продукта, дистрибутивы расширения и плагина,
+товарный знак и логотип «МакроМост» в состав лицензируемых материалов
+документации не входят и остаются собственностью правообладателя, если
+отдельно не указано иное.
+
+Тексты документации (README, docs/, NEWS.md, CHANGELOG.md, SECURITY.md,
+llms.txt) распространяются на условиях CC BY 4.0:
+https://creativecommons.org/licenses/by/4.0/legalcode.ru
+
+Вы можете копировать и распространять эти тексты, в том числе в изменённом
+виде, при указании авторства «МакроМост» и ссылки на
+https://github.com/Fender-arch/macro-most и https://macromost.ru.
+
+Логотип и знак «МакроМост» в каталоге assets/ можно использовать только для
+обозначения продукта «МакроМост» без изменений и без создания впечатления,
+что производный материал является официальным продуктом.
+
+The documentation in this repository is the public documentation and showcase
+of the commercial product MacroMost (МакроМост). Product source code and
+distribution packages are not included. Documentation texts are licensed under
+CC BY 4.0. The MacroMost name and logo are not licensed for reuse except to
+refer to the product.
